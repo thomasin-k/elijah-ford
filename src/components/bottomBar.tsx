@@ -1,6 +1,8 @@
 import React, { useState } from "react"
 import styled from "styled-components"
 import Link from "gatsby-plugin-transition-link/AniLink"
+import eye from "../images/eye.png"
+import info from "../images/info.png"
 
 // thin bar fixed to the bottom of every page, with the name and a menu
 
@@ -28,26 +30,101 @@ const Name = styled.div`
   padding-top: 2px;
 `
 
+// the eye from the painting pages; every few seconds it slowly blinks and
+// turns into the red "information", then back, to invite a click
 const MenuButton = styled.button`
-  background: none;
+  position: relative;
+  width: 70px;
+  height: 36px;
+  margin-right: -10px;
+  padding: 0;
   border: none;
-  padding: 0 0 0 10px;
+  background: none;
   cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 14px;
-  width: 30px;
 
   &:focus {
     outline: none;
   }
 
-  span {
-    display: block;
-    width: 20px;
-    height: 2px;
-    background-color: ${props => props.theme.blue};
+  img {
+    position: absolute;
+    right: 0;
+    pointer-events: none;
+  }
+
+  .eye {
+    height: 46px;
+    bottom: -6px;
+    transform-origin: 50% 45%;
+    animation: eyeCycle 9s ease-in-out infinite;
+  }
+
+  .info {
+    height: 72px;
+    bottom: -10px;
+    opacity: 0;
+    animation: infoCycle 9s ease-in-out infinite;
+  }
+
+  &:hover .eye,
+  &.open .eye {
+    animation: none;
+    opacity: 0;
+  }
+
+  &:hover .info,
+  &.open .info {
+    animation: none;
+    opacity: 1;
+  }
+
+  @keyframes eyeCycle {
+    0%,
+    40% {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+    46% {
+      opacity: 1;
+      transform: scaleY(0.08);
+    }
+    52% {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+    60% {
+      opacity: 0;
+      transform: scaleY(1);
+    }
+    86% {
+      opacity: 0;
+    }
+    96%,
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes infoCycle {
+    0%,
+    54% {
+      opacity: 0;
+    }
+    64%,
+    84% {
+      opacity: 1;
+    }
+    94%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .eye,
+    .info {
+      animation: none;
+    }
   }
 `
 
@@ -100,12 +177,12 @@ const BottomBar = () => {
           </Link>
         </Name>
         <MenuButton
+          className={open ? "open" : ""}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen(!open)}
         >
-          <span />
-          <span />
-          <span />
+          <img className="eye" src={eye} alt="" />
+          <img className="info" src={info} alt="" />
         </MenuButton>
       </Bar>
     </>
