@@ -7,7 +7,7 @@
 
 import React from "react"
 
-import Header from "./header"
+import BottomBar from "./bottomBar"
 import { ThemeProvider } from "styled-components"
 import { theme } from "../styles/theme"
 import "./layout.css"
@@ -17,8 +17,8 @@ import "./layout.css"
 const Layout = (props: any) => {
   return (
     <ThemeProvider theme={theme}>
-      <Header />
       <main>{props.children}</main>
+      <BottomBar />
     </ThemeProvider>
   )
 }

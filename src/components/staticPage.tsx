@@ -4,10 +4,10 @@ import styled from "styled-components"
 // this is a page wrapper for non-index static pages
 
 const StyledPage = styled.div`
-  margin: 200px 50px;
+  margin: 80px 50px 120px;
 
   @media only screen and (max-width: ${props => props.theme.mobileSize}) {
-    margin: 200px 25px;
+    margin: 120px 25px;
   }
 
   .title {
@@ -19,7 +19,7 @@ const StyledPage = styled.div`
       left: 50%;
       justify-content: center;
       transform: translate(-50%, 0);
-      top: 125px;
+      top: 50px;
     }
   }
 `

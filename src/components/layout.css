@@ -4,6 +4,7 @@ html,
 body {
   margin: 0 auto;
   font-family: "Hiragino Kaku Gothic Pro", sans-serif;
+  background-color: #eaeae8; /* average wall color from the painting photos */
 }
 
 a {
