@@ -288,15 +288,6 @@
     "thumb": "./images/bou/tile-AEFS0132.jpg"
   },
   {
-    "title": "Solid Illusion I",
-    "slug": "bou-25",
-    "medium": "Oil on canvas",
-    "size": "118\" x 79\"",
-    "year": "2020",
-    "image": "./images/bou/AEFS0134.jpg",
-    "thumb": "./images/bou/tile-AEFS0134.jpg"
-  },
-  {
     "title": "Solid Illusion II",
     "slug": "bou-26",
     "medium": "Oil on canvas",
@@ -304,6 +295,15 @@
     "year": "2020",
     "image": "./images/bou/AEFS0135.jpg",
     "thumb": "./images/bou/tile-AEFS0135.jpg"
+  },
+  {
+    "title": "Solid Illusion I",
+    "slug": "bou-25",
+    "medium": "Oil on canvas",
+    "size": "118\" x 79\"",
+    "year": "2020",
+    "image": "./images/bou/AEFS0134.jpg",
+    "thumb": "./images/bou/tile-AEFS0134.jpg"
   },
   {
     "title": "Elijah and the Elijahs",
