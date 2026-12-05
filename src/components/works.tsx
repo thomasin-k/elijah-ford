@@ -1,4 +1,4 @@
-import React from "react"
+import React, { useEffect, useRef, useState } from "react"
 import { graphql, useStaticQuery } from "gatsby"
 import styled from "styled-components"
 import WorkCard from "./workCard"
@@ -23,6 +23,14 @@ const Grid = styled.div`
   @media only screen and (max-width: ${props => props.theme.mobileSize}) {
     grid-auto-columns: 250px;
   }
+`
+
+// sizes the scroll area to the zoomed grid, so zooming out leaves no empty
+// space; the extra bottom padding keeps the last row clear of the bottom bar
+const Sizer = styled.div`
+  width: max-content;
+  padding-bottom: 36px;
+  background-color: ${props => props.theme.wall};
 `
 
 type WorksProps = {
@@ -52,17 +60,43 @@ const Works = (props: WorksProps) => {
 
   const allWorks = data.allWorksJson.edges
 
+  const gridRef = useRef<HTMLDivElement>(null)
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null)
+
+  useEffect(() => {
+    const el = gridRef.current
+    if (!el) return
+    const measure = () => setSize({ w: el.offsetWidth, h: el.offsetHeight })
+    measure()
+    if (typeof ResizeObserver === "undefined") return
+    const observer = new ResizeObserver(measure)
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
   return (
-    <Grid scaleAmount={props.scaleAmount}>
-      {allWorks.map((w: any) => (
-        <WorkCard
-          title={w.node.title}
-          image={w.node.thumb}
-          slug={w.node.slug}
-          key={w.node.title}
-        />
-      ))}
-    </Grid>
+    <Sizer
+      style={
+        size
+          ? {
+              width: size.w * props.scaleAmount,
+              height: size.h * props.scaleAmount,
+              overflow: "hidden",
+            }
+          : undefined
+      }
+    >
+      <Grid scaleAmount={props.scaleAmount} ref={gridRef}>
+        {allWorks.map((w: any) => (
+          <WorkCard
+            title={w.node.title}
+            image={w.node.thumb}
+            slug={w.node.slug}
+            key={w.node.title}
+          />
+        ))}
+      </Grid>
+    </Sizer>
   )
 }
 

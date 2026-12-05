@@ -35,10 +35,23 @@ const Main = (props: MainProps) => {
   useEffect(() => {
     if (initial && container !== null) {
       const { scrollLeft, scrollTop } = container.current.container.current
-      // on initial visit, or refresh, place the scroll position in a random place
-      container.current
-        .getElement()
-        .scrollTo(Math.random() * 5000, Math.random() * 5000)
+      // on initial visit, or refresh, open centered on a random painting
+      // (never on empty space)
+      const el = container.current.getElement()
+      const grid =
+        el.firstElementChild && el.firstElementChild.firstElementChild
+      const tiles = grid ? Array.from(grid.children) : []
+      if (tiles.length) {
+        const tile: any = tiles[Math.floor(Math.random() * tiles.length)]
+        const box = el.getBoundingClientRect()
+        const r = tile.getBoundingClientRect()
+        const x = r.left - box.left + el.scrollLeft + r.width / 2
+        const y = r.top - box.top + el.scrollTop + r.height / 2
+        el.scrollTo(
+          Math.max(0, x - el.clientWidth / 2),
+          Math.max(0, y - (el.clientHeight - 36) / 2)
+        )
+      }
       setInitial(false)
       setScrollPos([scrollLeft, scrollTop])
     } else if (!initial && container !== null) {
