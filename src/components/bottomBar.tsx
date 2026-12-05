@@ -55,15 +55,17 @@ const MenuButton = styled.button`
   .eye {
     height: 46px;
     bottom: -6px;
-    transform-origin: 50% 45%;
-    animation: eyeCycle 9s ease-in-out infinite;
+    transform-origin: 50% 40%;
+    animation: eyeCycle 10s infinite;
   }
 
+  /* sized so the drawn word is as wide as the drawn eye, centered on it */
   .info {
-    height: 72px;
-    bottom: -10px;
+    height: 43px;
+    right: 2px;
+    bottom: 1px;
     opacity: 0;
-    animation: infoCycle 9s ease-in-out infinite;
+    animation: infoCycle 10s infinite;
   }
 
   &:hover .eye,
@@ -78,43 +80,60 @@ const MenuButton = styled.button`
     opacity: 1;
   }
 
+  /* a slow, smoothly eased blink (close, pause, open), then a crossfade
+     to "information", a hold, and a crossfade back */
   @keyframes eyeCycle {
     0%,
+    30% {
+      opacity: 1;
+      transform: scaleY(1);
+      animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
+    }
     40% {
       opacity: 1;
-      transform: scaleY(1);
+      transform: scaleY(0.06);
+      animation-timing-function: linear;
     }
-    46% {
+    43% {
       opacity: 1;
-      transform: scaleY(0.08);
+      transform: scaleY(0.06);
+      animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
     }
-    52% {
+    53% {
       opacity: 1;
       transform: scaleY(1);
+      animation-timing-function: ease-in-out;
     }
-    60% {
+    57% {
+      opacity: 1;
+      transform: scaleY(1);
+      animation-timing-function: ease-in-out;
+    }
+    67%,
+    85% {
       opacity: 0;
       transform: scaleY(1);
+      animation-timing-function: ease-in-out;
     }
-    86% {
-      opacity: 0;
-    }
-    96%,
+    95%,
     100% {
       opacity: 1;
+      transform: scaleY(1);
     }
   }
 
   @keyframes infoCycle {
     0%,
-    54% {
+    57% {
       opacity: 0;
+      animation-timing-function: ease-in-out;
     }
-    64%,
-    84% {
+    67%,
+    85% {
       opacity: 1;
+      animation-timing-function: ease-in-out;
     }
-    94%,
+    95%,
     100% {
       opacity: 0;
     }
