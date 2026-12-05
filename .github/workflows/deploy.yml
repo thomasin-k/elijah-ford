@@ -1,0 +1,26 @@
+name: Build and publish site
+
+on:
+  push:
+    branches: [main, add-new-paintings]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 14
+      - run: npm ci
+      - run: npx gatsby build
+      # Only the main branch is published to elijahford.com
+      - if: github.ref == 'refs/heads/main'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          cname: elijahford.com

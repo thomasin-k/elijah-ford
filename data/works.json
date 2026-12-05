@@ -1,11 +1,102 @@
 [
   {
+    "title": "Dog with Yellow Hair",
+    "slug": "bou-30",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2024",
+    "image": "./images/bou/dog-with-yellow-hair.jpg",
+    "thumb": "./images/bou/tile-dog-with-yellow-hair.jpg"
+  },
+  {
+    "title": "White Dog",
+    "slug": "bou-31",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2024-2025",
+    "image": "./images/bou/white-dog.jpg",
+    "thumb": "./images/bou/tile-white-dog.jpg"
+  },
+  {
+    "title": "Dog on Red Pillow",
+    "slug": "bou-32",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2024",
+    "image": "./images/bou/dog-on-red-pillow.jpg",
+    "thumb": "./images/bou/tile-dog-on-red-pillow.jpg"
+  },
+  {
+    "title": "Sunset Dog",
+    "slug": "bou-36",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2025",
+    "image": "./images/bou/sunset-dog.jpg",
+    "thumb": "./images/bou/tile-sunset-dog.jpg"
+  },
+  {
+    "title": "Wolfie was a Gift",
+    "slug": "bou-34",
+    "medium": "Oil on canvas",
+    "size": "54\" x 45\"",
+    "year": "2023-2024",
+    "image": "./images/bou/wolfie-was-a-gift.jpg",
+    "thumb": "./images/bou/tile-wolfie-was-a-gift.jpg"
+  },
+  {
+    "title": "Dog in the Garden",
+    "slug": "bou-35",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2024-2025",
+    "image": "./images/bou/dog-in-the-garden.jpg",
+    "thumb": "./images/bou/tile-dog-in-the-garden.jpg"
+  },
+  {
+    "title": "Lois and Bud",
+    "slug": "bou-33",
+    "medium": "Oil on canvas",
+    "size": "106\" x 76\"",
+    "year": "2023-2025",
+    "image": "./images/bou/lois-and-bud.jpg",
+    "thumb": "./images/bou/tile-lois-and-bud.jpg"
+  },
+  {
+    "title": "Dog with Blue Face",
+    "slug": "bou-37",
+    "medium": "Oil on linen",
+    "size": "36\" x 30\"",
+    "year": "2024-2025",
+    "image": "./images/bou/dog-with-blue-face.jpg",
+    "thumb": "./images/bou/tile-dog-with-blue-face.jpg"
+  },
+  {
+    "title": "Dog Rolling in Grass",
+    "slug": "bou-38",
+    "medium": "Oil on canvas",
+    "size": "27\" x 26\"",
+    "year": "2024-2025",
+    "image": "./images/bou/dog-rolling-in-grass.jpg",
+    "thumb": "./images/bou/tile-dog-rolling-in-grass.jpg"
+  },
+  {
+    "title": "Dog on a Walk",
+    "slug": "bou-39",
+    "medium": "Oil on canvas",
+    "size": "14\" x 25\"",
+    "year": "2024-2025",
+    "image": "./images/bou/dog-on-a-walk.jpg",
+    "thumb": "./images/bou/tile-dog-on-a-walk.jpg"
+  },
+  {
     "title": "Little Cowboy S.T. S2 Ep.2 (Don't Shoot)",
     "slug": "bou-1",
     "medium": "Oil on canvas",
     "size": "28\" x 40\"",
     "year": "2018",
-    "image": "./images/bou/AEFS0111.jpg"
+    "image": "./images/bou/AEFS0111.jpg",
+    "thumb": "./images/bou/tile-AEFS0111.jpg"
   },
   {
     "title": "Goblin Defines Mood",
@@ -13,7 +104,8 @@
     "medium": "Oil on canvas",
     "size": "35.5\" x 23.5\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0112.jpg"
+    "image": "./images/bou/AEFS0112.jpg",
+    "thumb": "./images/bou/tile-AEFS0112.jpg"
   },
   {
     "title": "Hero",
@@ -21,7 +113,8 @@
     "medium": "Oil on canvas",
     "size": "12\" x 20\"",
     "year": "2019",
-    "image": "./images/bou/AEFS0113.jpg"
+    "image": "./images/bou/AEFS0113.jpg",
+    "thumb": "./images/bou/tile-AEFS0113.jpg"
   },
   {
     "title": "Behind Third Base III",
@@ -29,7 +122,8 @@
     "medium": "Oil on canvas",
     "size": "69\" x 69\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0114.jpg"
+    "image": "./images/bou/AEFS0114.jpg",
+    "thumb": "./images/bou/tile-AEFS0114.jpg"
   },
   {
     "title": "Safe Fan",
@@ -37,7 +131,8 @@
     "medium": "Oil on canvas",
     "size": "30\" x 24\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0115.jpg"
+    "image": "./images/bou/AEFS0115.jpg",
+    "thumb": "./images/bou/tile-AEFS0115.jpg"
   },
   {
     "title": "Behind Third Base II",
@@ -45,7 +140,8 @@
     "medium": "Oil on canvas",
     "size": "72\" x 71 3/4\"",
     "year": "2019",
-    "image": "./images/bou/AEFS0116.jpg"
+    "image": "./images/bou/AEFS0116.jpg",
+    "thumb": "./images/bou/tile-AEFS0116.jpg"
   },
   {
     "title": "Safe Hands",
@@ -53,7 +149,8 @@
     "medium": "Oil on canvas",
     "size": "25.5\" x 21\"",
     "year": "2016",
-    "image": "./images/bou/AEFS0117.jpg"
+    "image": "./images/bou/AEFS0117.jpg",
+    "thumb": "./images/bou/tile-AEFS0117.jpg"
   },
   {
     "title": "Behind Third Base I",
@@ -61,7 +158,8 @@
     "medium": "Oil on canvas",
     "size": "72\" x 68.5\"",
     "year": "2019",
-    "image": "./images/bou/AEFS0118.jpg"
+    "image": "./images/bou/AEFS0118.jpg",
+    "thumb": "./images/bou/tile-AEFS0118.jpg"
   },
   {
     "title": "Cerulean Protection",
@@ -69,7 +167,8 @@
     "medium": "Oil on linen",
     "size": "36\" x 36\"",
     "year": "2019",
-    "image": "./images/bou/AEFS0119.jpg"
+    "image": "./images/bou/AEFS0119.jpg",
+    "thumb": "./images/bou/tile-AEFS0119.jpg"
   },
   {
     "title": "Island",
@@ -77,7 +176,8 @@
     "medium": "Oil on canvas",
     "size": "24\" x 24\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0120.jpg"
+    "image": "./images/bou/AEFS0120.jpg",
+    "thumb": "./images/bou/tile-AEFS0120.jpg"
   },
   {
     "title": "Peacescape",
@@ -85,7 +185,8 @@
     "medium": "Oil on canvas",
     "size": "79.5\" x 58\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0121.jpg"
+    "image": "./images/bou/AEFS0121.jpg",
+    "thumb": "./images/bou/tile-AEFS0121.jpg"
   },
   {
     "title": "Cactus, Drums & Ash",
@@ -93,7 +194,8 @@
     "medium": "Oil on canvas",
     "size": "36\" x 23.5\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0122.jpg"
+    "image": "./images/bou/AEFS0122.jpg",
+    "thumb": "./images/bou/tile-AEFS0122.jpg"
   },
   {
     "title": "Nights, Love, and Time at Dawn",
@@ -101,7 +203,8 @@
     "medium": "Oil on canvas",
     "size": "60\" x 36\"",
     "year": "2016",
-    "image": "./images/bou/AEFS0123.jpg"
+    "image": "./images/bou/AEFS0123.jpg",
+    "thumb": "./images/bou/tile-AEFS0123.jpg"
   },
   {
     "title": "Ochre Little Cowboy",
@@ -109,7 +212,8 @@
     "medium": "Oil on linen",
     "size": "11\" x 14\"",
     "year": "2018",
-    "image": "./images/bou/AEFS0124.jpg"
+    "image": "./images/bou/AEFS0124.jpg",
+    "thumb": "./images/bou/tile-AEFS0124.jpg"
   },
   {
     "title": "Untitled (Big Blue)",
@@ -117,7 +221,8 @@
     "medium": "Oil on canvas",
     "size": "82.5\" x 59.5\"",
     "year": "2016",
-    "image": "./images/bou/AEFS0125.jpg"
+    "image": "./images/bou/AEFS0125.jpg",
+    "thumb": "./images/bou/tile-AEFS0125.jpg"
   },
   {
     "title": "SM Eating with Your Eyes",
@@ -125,7 +230,8 @@
     "medium": "Oil and Pastel on canvas",
     "size": "63\" x 71\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0126.jpg"
+    "image": "./images/bou/AEFS0126.jpg",
+    "thumb": "./images/bou/tile-AEFS0126.jpg"
   },
   {
     "title": "Honey Planet",
@@ -133,7 +239,8 @@
     "medium": "Oil on canvas",
     "size": "42.5\" x 35\"",
     "year": "2016",
-    "image": "./images/bou/AEFS0127.jpg"
+    "image": "./images/bou/AEFS0127.jpg",
+    "thumb": "./images/bou/tile-AEFS0127.jpg"
   },
   {
     "title": "Not My Tiger",
@@ -141,7 +248,8 @@
     "medium": "Oil on canvas",
     "size": "19\" x 19\"",
     "year": "2019",
-    "image": "./images/bou/AEFS0128.jpg"
+    "image": "./images/bou/AEFS0128.jpg",
+    "thumb": "./images/bou/tile-AEFS0128.jpg"
   },
   {
     "title": "Love Caught Time (Mascots)",
@@ -149,7 +257,8 @@
     "medium": "Oil on canvas",
     "size": "60\" x 60\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0129.jpg"
+    "image": "./images/bou/AEFS0129.jpg",
+    "thumb": "./images/bou/tile-AEFS0129.jpg"
   },
   {
     "title": "Spider Man",
@@ -157,7 +266,8 @@
     "medium": "Oil on canvas",
     "size": "11\" x 17\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0130.jpg"
+    "image": "./images/bou/AEFS0130.jpg",
+    "thumb": "./images/bou/tile-AEFS0130.jpg"
   },
   {
     "title": "Justice for Elijah Mclain",
@@ -165,7 +275,8 @@
     "medium": "Oil on canvas",
     "size": "15\" x 15\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0131.jpg"
+    "image": "./images/bou/AEFS0131.jpg",
+    "thumb": "./images/bou/tile-AEFS0131.jpg"
   },
   {
     "title": "Presence",
@@ -173,7 +284,8 @@
     "medium": "Oil on canvas",
     "size": "72\" x 87\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0132.jpg"
+    "image": "./images/bou/AEFS0132.jpg",
+    "thumb": "./images/bou/tile-AEFS0132.jpg"
   },
   {
     "title": "Solid Illusion I",
@@ -181,7 +293,8 @@
     "medium": "Oil on canvas",
     "size": "118\" x 79\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0134.jpg"
+    "image": "./images/bou/AEFS0134.jpg",
+    "thumb": "./images/bou/tile-AEFS0134.jpg"
   },
   {
     "title": "Solid Illusion II",
@@ -189,7 +302,8 @@
     "medium": "Oil on canvas",
     "size": "118\" x 79\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0135.jpg"
+    "image": "./images/bou/AEFS0135.jpg",
+    "thumb": "./images/bou/tile-AEFS0135.jpg"
   },
   {
     "title": "Elijah and the Elijahs",
@@ -197,7 +311,8 @@
     "medium": "Oil on canvas",
     "size": "24\" x 30\"",
     "year": "2018",
-    "image": "./images/bou/AEFS0133.jpg"
+    "image": "./images/bou/AEFS0133.jpg",
+    "thumb": "./images/bou/tile-AEFS0133.jpg"
   },
   {
     "title": "Mask & Masculinity",
@@ -205,7 +320,8 @@
     "medium": "Oil on canvas",
     "size": "36\" x 60\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0136.jpg"
+    "image": "./images/bou/AEFS0136.jpg",
+    "thumb": "./images/bou/tile-AEFS0136.jpg"
   },
   {
     "title": "Pasta So Good, Great Job",
@@ -213,7 +329,8 @@
     "medium": "Oil on canvas",
     "size": "23\" x 20.5\"",
     "year": "2020",
-    "image": "./images/bou/AEFS0137.jpg"
+    "image": "./images/bou/AEFS0137.jpg",
+    "thumb": "./images/bou/tile-AEFS0137.jpg"
   },
   {
     "title": "Love Escapes the Night to Find Time for Herself (Diptych)",
@@ -221,6 +338,7 @@
     "medium": "Oil on canvas",
     "size": "22.25\" x 27.75\"",
     "year": "2011",
-    "image": "./images/bou/AEFS0138.jpg"
+    "image": "./images/bou/AEFS0138.jpg",
+    "thumb": "./images/bou/tile-AEFS0138.jpg"
   }
 ]

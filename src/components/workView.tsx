@@ -62,7 +62,7 @@ const Info = styled(a.div)`
 const MoreInfoButton = styled.div`
   position: fixed;
   right: 50px;
-  bottom: 20px;
+  bottom: 56px;
   cursor: pointer;
   display: flex;
   justify-content: center;

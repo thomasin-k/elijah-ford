@@ -7,25 +7,21 @@ import WorkCard from "./workCard"
 
 const Grid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(750px, 1fr));
+  grid-template-rows: repeat(5, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: 750px;
   grid-gap: 2rem;
-  justify-content: space-between;
-  width: 250vw;
+  width: max-content;
   transform-origin: top left;
   transform: scale(${props => props.scaleAmount});
-  background-color: white;
+  background-color: ${props => props.theme.wall};
 
   @media only screen and (max-width: 810px) {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    grid-auto-rows: 225px;
-  }
-
-  @media only screen and (max-width: 782px) {
-    grid-auto-rows: 300px;
+    grid-auto-columns: 300px;
   }
 
   @media only screen and (max-width: ${props => props.theme.mobileSize}) {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-auto-columns: 250px;
   }
 `
 
@@ -41,7 +37,7 @@ const Works = (props: WorksProps) => {
           node {
             title
             slug
-            image {
+            thumb {
               childImageSharp {
                 fluid(maxWidth: 1440) {
                   ...GatsbyImageSharpFluid
@@ -61,7 +57,7 @@ const Works = (props: WorksProps) => {
       {allWorks.map((w: any) => (
         <WorkCard
           title={w.node.title}
-          image={w.node.image}
+          image={w.node.thumb}
           slug={w.node.slug}
           key={w.node.title}
         />
