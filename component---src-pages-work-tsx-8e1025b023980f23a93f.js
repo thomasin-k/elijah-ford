@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[12],{hkpG:function(e,n,p){"use strict";p.r(n);var w=p("QeBL");n.default=w.default}}]);
+//# sourceMappingURL=component---src-pages-work-tsx-8e1025b023980f23a93f.js.map
