@@ -24,10 +24,11 @@ const Bar = styled.nav`
 `
 
 const Name = styled.div`
+  align-self: flex-start;
+  padding-top: 6px;
   font-size: 14px;
   letter-spacing: 3px;
   line-height: 1;
-  padding-top: 2px;
 `
 
 // the eye from the painting pages; every few seconds it slowly blinks and
