@@ -65,6 +65,7 @@ const MenuButton = styled.button`
     right: 2px;
     bottom: 1px;
     opacity: 0;
+    transform-origin: 50% 53%;
     animation: infoCycle 10s infinite;
   }
 
@@ -80,8 +81,9 @@ const MenuButton = styled.button`
     opacity: 1;
   }
 
-  /* a slow, smoothly eased blink (close, pause, open), then a crossfade
-     to "information", a hold, and a crossfade back */
+  /* the eye slowly closes; once shut it becomes "information", which opens
+     the same way, holds, closes, and turns back into the shut eye, which
+     opens again. Only one of the two is ever visible. */
   @keyframes eyeCycle {
     0%,
     30% {
@@ -92,28 +94,16 @@ const MenuButton = styled.button`
     40% {
       opacity: 1;
       transform: scaleY(0.06);
-      animation-timing-function: linear;
     }
-    43% {
+    40.1%,
+    84.9% {
+      opacity: 0;
+      transform: scaleY(0.06);
+    }
+    85% {
       opacity: 1;
       transform: scaleY(0.06);
       animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
-    }
-    53% {
-      opacity: 1;
-      transform: scaleY(1);
-      animation-timing-function: ease-in-out;
-    }
-    57% {
-      opacity: 1;
-      transform: scaleY(1);
-      animation-timing-function: ease-in-out;
-    }
-    67%,
-    85% {
-      opacity: 0;
-      transform: scaleY(1);
-      animation-timing-function: ease-in-out;
     }
     95%,
     100% {
@@ -124,18 +114,29 @@ const MenuButton = styled.button`
 
   @keyframes infoCycle {
     0%,
-    57% {
+    39.9% {
       opacity: 0;
-      animation-timing-function: ease-in-out;
+      transform: scaleY(0.06);
     }
-    67%,
+    40% {
+      opacity: 1;
+      transform: scaleY(0.06);
+      animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
+    }
+    50%,
+    75% {
+      opacity: 1;
+      transform: scaleY(1);
+      animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
+    }
     85% {
       opacity: 1;
-      animation-timing-function: ease-in-out;
+      transform: scaleY(0.06);
     }
-    95%,
+    85.1%,
     100% {
       opacity: 0;
+      transform: scaleY(0.06);
     }
   }
 
