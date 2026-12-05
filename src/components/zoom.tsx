@@ -21,6 +21,41 @@ const ZoomSlider = styled(Slider)`
   }
 `
 
+// holds the slider line with a + at its top and a - at its bottom
+const Track = styled.div`
+  position: relative;
+  height: 100%;
+`
+
+const Step = styled.button`
+  position: absolute;
+  left: -16px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #001e82;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+  }
+
+  &.plus {
+    top: -4px;
+  }
+
+  &.minus {
+    bottom: -4px;
+  }
+`
+
+const MIN = 0.2
+const MAX = 3
+const STEP = 0.2
+
 type ZoomProps = {
   scaleAmount: number
   setScaleAmount: (n: number) => void
@@ -31,19 +66,40 @@ const Zoom = (props: ZoomProps) => {
   const handleChange = (event: any, newValue: any) => {
     setScaleAmount(newValue)
   }
+
+  const zoomBy = (amount: number) => {
+    const next = Math.round((scaleAmount + amount) * 10) / 10
+    setScaleAmount(Math.min(MAX, Math.max(MIN, next)))
+  }
   return (
     <Container>
       <p>Zoom</p>
-      <ZoomSlider
-        defaultValue={1}
-        value={scaleAmount}
-        onChange={handleChange}
-        orientation="vertical"
-        min={0.2}
-        max={3}
-        step={0.1}
-        aria-labelledby="continuous-slider"
-      />
+      <Track>
+        <Step
+          className="plus"
+          aria-label="Zoom in"
+          onClick={() => zoomBy(STEP)}
+        >
+          +
+        </Step>
+        <ZoomSlider
+          defaultValue={1}
+          value={scaleAmount}
+          onChange={handleChange}
+          orientation="vertical"
+          min={MIN}
+          max={MAX}
+          step={0.1}
+          aria-labelledby="continuous-slider"
+        />
+        <Step
+          className="minus"
+          aria-label="Zoom out"
+          onClick={() => zoomBy(-STEP)}
+        >
+          −
+        </Step>
+      </Track>
     </Container>
   )
 }
