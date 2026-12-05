@@ -243,13 +243,13 @@
     "thumb": "./images/bou/tile-AEFS0127.jpg"
   },
   {
-    "title": "Not My Tiger",
-    "slug": "bou-18",
+    "title": "Solid Illusion I",
+    "slug": "bou-25",
     "medium": "Oil on canvas",
-    "size": "19\" x 19\"",
-    "year": "2019",
-    "image": "./images/bou/AEFS0128.jpg",
-    "thumb": "./images/bou/tile-AEFS0128.jpg"
+    "size": "118\" x 79\"",
+    "year": "2020",
+    "image": "./images/bou/AEFS0134.jpg",
+    "thumb": "./images/bou/tile-AEFS0134.jpg"
   },
   {
     "title": "Love Caught Time (Mascots)",
@@ -297,13 +297,13 @@
     "thumb": "./images/bou/tile-AEFS0135.jpg"
   },
   {
-    "title": "Solid Illusion I",
-    "slug": "bou-25",
+    "title": "Not My Tiger",
+    "slug": "bou-18",
     "medium": "Oil on canvas",
-    "size": "118\" x 79\"",
-    "year": "2020",
-    "image": "./images/bou/AEFS0134.jpg",
-    "thumb": "./images/bou/tile-AEFS0134.jpg"
+    "size": "19\" x 19\"",
+    "year": "2019",
+    "image": "./images/bou/AEFS0128.jpg",
+    "thumb": "./images/bou/tile-AEFS0128.jpg"
   },
   {
     "title": "Elijah and the Elijahs",
