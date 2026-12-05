@@ -5,11 +5,21 @@ import WorkCard from "./workCard"
 
 // presentational component for work cards
 
+const ROWS = 5
+// paintings numbered bou-30 and up are the December 2026 additions; a narrow
+// gap (10% of a column) separates them from the older work
+const FIRST_NEW_NUMBER = 30
+
 const Grid = styled.div`
+  --col: 750px;
   display: grid;
-  grid-template-rows: repeat(5, auto);
+  grid-template-rows: repeat(${ROWS}, auto);
+  grid-template-columns: ${props =>
+    props.newCols
+      ? `repeat(${props.newCols}, var(--col)) calc(var(--col) * 0.1)`
+      : "none"};
   grid-auto-flow: column;
-  grid-auto-columns: 750px;
+  grid-auto-columns: var(--col);
   grid-gap: 2rem;
   width: max-content;
   transform-origin: top left;
@@ -17,12 +27,16 @@ const Grid = styled.div`
   background-color: ${props => props.theme.wall};
 
   @media only screen and (max-width: 810px) {
-    grid-auto-columns: 300px;
+    --col: 300px;
   }
 
   @media only screen and (max-width: ${props => props.theme.mobileSize}) {
-    grid-auto-columns: 250px;
+    --col: 250px;
   }
+`
+
+const Spacer = styled.div`
+  grid-row: 1 / -1;
 `
 
 // sizes the scroll area to the zoomed grid, so zooming out leaves no empty
@@ -60,6 +74,18 @@ const Works = (props: WorksProps) => {
 
   const allWorks = data.allWorksJson.edges
 
+  // how many works at the start of the list are the new ones
+  const slugNumber = (slug: string) =>
+    parseInt(slug.split("-").pop() || "0", 10)
+  let newCount = 0
+  while (
+    newCount < allWorks.length &&
+    slugNumber(allWorks[newCount].node.slug) >= FIRST_NEW_NUMBER
+  )
+    newCount++
+  const hasGap = newCount > 0 && newCount < allWorks.length
+  const newCols = hasGap ? Math.ceil(newCount / ROWS) : 0
+
   const gridRef = useRef<HTMLDivElement>(null)
   const [size, setSize] = useState<{ w: number; h: number } | null>(null)
 
@@ -86,14 +112,16 @@ const Works = (props: WorksProps) => {
           : undefined
       }
     >
-      <Grid scaleAmount={props.scaleAmount} ref={gridRef}>
-        {allWorks.map((w: any) => (
-          <WorkCard
-            title={w.node.title}
-            image={w.node.thumb}
-            slug={w.node.slug}
-            key={w.node.title}
-          />
+      <Grid scaleAmount={props.scaleAmount} newCols={newCols} ref={gridRef}>
+        {allWorks.map((w: any, i: number) => (
+          <React.Fragment key={w.node.title}>
+            {hasGap && i === newCount && <Spacer data-spacer="true" />}
+            <WorkCard
+              title={w.node.title}
+              image={w.node.thumb}
+              slug={w.node.slug}
+            />
+          </React.Fragment>
         ))}
       </Grid>
     </Sizer>

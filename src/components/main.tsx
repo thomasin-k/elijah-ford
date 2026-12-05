@@ -40,7 +40,11 @@ const Main = (props: MainProps) => {
       const el = container.current.getElement()
       const grid =
         el.firstElementChild && el.firstElementChild.firstElementChild
-      const tiles = grid ? Array.from(grid.children) : []
+      const tiles = grid
+        ? Array.from(grid.children).filter(
+            (c: any) => !c.dataset || !c.dataset.spacer
+          )
+        : []
       if (tiles.length) {
         const tile: any = tiles[Math.floor(Math.random() * tiles.length)]
         const box = el.getBoundingClientRect()
