@@ -15,7 +15,7 @@ const Bar = styled.nav`
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: ${props => props.theme.wall};
+  background-color: white;
   border-top: 1px solid ${props => props.theme.blue};
   color: ${props => props.theme.blue};
   z-index: 20;
@@ -57,7 +57,7 @@ const Menu = styled.div`
   bottom: 36px;
   display: flex;
   flex-direction: column;
-  background-color: ${props => props.theme.wall};
+  background-color: white;
   border: 1px solid ${props => props.theme.blue};
   border-bottom: none;
   z-index: 20;
