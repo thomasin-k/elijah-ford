@@ -183,9 +183,7 @@ const BottomBar = () => {
           <Link fade to="/" onClick={() => setOpen(false)}>
             Home
           </Link>
-          <Link fade to="/store" onClick={() => setOpen(false)}>
-            Store
-          </Link>
+          {/* Store hidden for now; the page is still in src/pages/store.tsx */}
           <Link fade to="/about" onClick={() => setOpen(false)}>
             About
           </Link>
