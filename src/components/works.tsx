@@ -7,7 +7,7 @@ import WorkCard from "./workCard"
 
 const ROWS = 5
 // paintings numbered bou-30 and up are the December 2026 additions; a narrow
-// gap (10% of a column) separates them from the older work
+// gap (20% of a column) separates them from the older work
 const FIRST_NEW_NUMBER = 30
 
 const Grid = styled.div`
@@ -16,7 +16,7 @@ const Grid = styled.div`
   grid-template-rows: repeat(${ROWS}, auto);
   grid-template-columns: ${props =>
     props.newCols
-      ? `repeat(${props.newCols}, var(--col)) calc(var(--col) * 0.1)`
+      ? `repeat(${props.newCols}, var(--col)) calc(var(--col) * 0.2)`
       : "none"};
   grid-auto-flow: column;
   grid-auto-columns: var(--col);
