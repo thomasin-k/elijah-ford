@@ -15,9 +15,33 @@ const Container = styled.div`
   }
 `
 
+// a thicker line, with a wide clickable area so a click anywhere along it
+// jumps straight to that zoom level
 const ZoomSlider = styled(Slider)`
   &.MuiSlider-root {
     color: #001e82;
+    cursor: pointer;
+  }
+
+  &.MuiSlider-root.MuiSlider-vertical {
+    padding: 0 18px;
+  }
+
+  &.MuiSlider-vertical .MuiSlider-rail,
+  &.MuiSlider-vertical .MuiSlider-track {
+    width: 5px;
+    border-radius: 3px;
+  }
+
+  &.MuiSlider-vertical .MuiSlider-rail {
+    opacity: 0.35;
+  }
+
+  &.MuiSlider-vertical .MuiSlider-thumb {
+    width: 14px;
+    height: 14px;
+    margin-left: -4.5px;
+    margin-bottom: -7px;
   }
 `
 
@@ -29,7 +53,7 @@ const Track = styled.div`
 
 const Step = styled.button`
   position: absolute;
-  left: -16px;
+  left: -14px;
   padding: 0;
   border: none;
   background: none;
