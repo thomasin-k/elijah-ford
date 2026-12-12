@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react"
+import React, { useEffect, useLayoutEffect, useState, useRef } from "react"
 import styled from "styled-components"
 import ScrollContainer from "react-indiana-drag-scroll"
 import Works from "./works"
@@ -11,6 +11,11 @@ const DragContainer = styled(ScrollContainer)`
   width: 100vw;
   overflow: scroll !important;
 `
+
+// height of the fixed bottom bar, so "the middle" means the visible middle
+const BAR = 36
+const useIsoLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect
 
 type MainProps = {
   initial: boolean
@@ -64,10 +69,40 @@ const Main = (props: MainProps) => {
     }
   }, [])
 
+  // the point of the wall at the middle of the screen, in unzoomed units,
+  // so zooming keeps that point in the middle instead of the top-left
+  const scaleRef = useRef(scaleAmount)
+  const centerRef = useRef<{ x: number; y: number } | null>(null)
+
+  const rememberCenter = () => {
+    if (!container.current) return
+    const el = container.current.getElement()
+    centerRef.current = {
+      x: (el.scrollLeft + el.clientWidth / 2) / scaleRef.current,
+      y: (el.scrollTop + (el.clientHeight - BAR) / 2) / scaleRef.current,
+    }
+  }
+
+  useIsoLayoutEffect(() => {
+    if (scaleRef.current === scaleAmount) return
+    if (!centerRef.current) rememberCenter()
+    scaleRef.current = scaleAmount
+    const el = container.current && container.current.getElement()
+    const c = centerRef.current
+    if (el && c) {
+      el.scrollTo(
+        Math.max(0, c.x * scaleAmount - el.clientWidth / 2),
+        Math.max(0, c.y * scaleAmount - (el.clientHeight - BAR) / 2)
+      )
+    }
+  }, [scaleAmount])
+
   const handleScroll = () => {
     if (container !== null) {
       const { scrollLeft, scrollTop } = container.current.container.current
       setScrollPos([scrollLeft, scrollTop])
+      // ignore the scroll event caused by our own re-centering on zoom
+      if (scaleRef.current === scaleAmount) rememberCenter()
     }
   }
 
