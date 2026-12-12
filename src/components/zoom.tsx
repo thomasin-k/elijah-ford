@@ -77,7 +77,7 @@ const Step = styled.button`
 `
 
 const MIN = 0.2
-const MAX = 3
+const MAX = 3.75 // 25% closer than the original 3x
 const STEP = 0.2
 
 type ZoomProps = {
